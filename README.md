@@ -1,4 +1,4 @@
-<img src="portada.png?v=96d4e36" width="100%" alt="Cristopher Morales · BI Analyst / SQL · Power BI · Python">
+<img src="https://github.com/eristofferius/eristofferius/raw/96d4e3613545b6fa8c547f936ed788295b1b8ba2/portada.png" width="100%" alt="Cristopher Morales · BI Analyst / SQL · Power BI · Python">
 
 ## Sobre mí
 
